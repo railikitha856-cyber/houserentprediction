@@ -20,9 +20,10 @@ It is a beginner-level machine learning project built to understand the **end-to
 - **Linear Regression**
 
 ## Results
-- Achieved **95.3% accuracy (R² score)** on the test dataset.
+- Achieved **95.3% accuracy-catboostRegressor (R² score)** on the test dataset.
 
 ## Key Learnings
+-regression model
 - Proper separation of features and target variable
 - Avoiding data leakage
 - Importance of feature consistency during training
